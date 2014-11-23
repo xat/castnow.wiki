@@ -10,4 +10,4 @@ Make sure you are using the latest stable node and npm version. Also make sure y
 
 #### reporting bugs/issues
 
-Please always append the output of --debug to your issues. This will make problem solving much easier.
+Please always append the debug output to your issues. You can enable the debug messages by setting the DEBUG ENV variable before running the castnow-command like this: `DEBUG=castnow* castnow ./myvideo.mp4`
