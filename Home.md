@@ -4,6 +4,8 @@
 
 Likely your firewall is blocking traffic. Ensure to open the TCP ports from 4100 to 4105 and the UDP port 5353. Also make sure to update castnow to at least version 0.4.3.
 
+Another potential issue, is castnow might be binding to the wrong IP address. Check which IP address the web server is being started on, if a wrong IP address is being used, you can pass the --myip parameter to choose the correct network
+
 #### castnow fails on installation
 
 Make sure you are using the latest stable node and npm version. Also make sure you have git installed... then try again.
