@@ -4,6 +4,11 @@
 
 Likely your firewall is blocking traffic. Ensure to open the TCP ports from 4100 to 4105 and the UDP port 5353. Also make sure to update castnow to at least version 0.4.3.
 
+Port commands:
+
+sudo /sbin/iptables -A INPUT -p udp --dport 5353 -j ACCEPT  
+sudo /sbin/iptables -A INPUT -p tcp --match multiport --dports 4100:41050 -j ACCEPT 
+
 Another potential issue, is castnow might be binding to the wrong IP address. Check which IP address the web server is being started on, if a wrong IP address is being used, you can pass the --myip parameter to choose the correct network
 
 #### castnow fails on installation
