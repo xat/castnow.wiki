@@ -7,7 +7,7 @@ Likely your firewall is blocking traffic. Ensure to open the TCP ports from 4100
 Port commands:
 
 sudo /sbin/iptables -A INPUT -p udp --dport 5353 -j ACCEPT  
-sudo /sbin/iptables -A INPUT -p tcp --match multiport --dports 4100:41050 -j ACCEPT 
+sudo /sbin/iptables -A INPUT -p tcp --match multiport --dports 4100:4105 -j ACCEPT 
 
 Another potential issue, is castnow might be binding to the wrong IP address. Check which IP address the web server is being started on, if a wrong IP address is being used, you can pass the --myip parameter to choose the correct network
 
