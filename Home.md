@@ -9,7 +9,9 @@ Port commands:
 sudo /sbin/iptables -A INPUT -p udp --dport 5353 -j ACCEPT  
 sudo /sbin/iptables -A INPUT -p tcp --match multiport --dports 4100:4105 -j ACCEPT 
 
-Another potential issue, is castnow might be binding to the wrong IP address. Check which IP address the web server is being started on, if a wrong IP address is being used, you can pass the --myip parameter to choose the correct network
+Another potential issue, is castnow might be binding to the wrong IP address. Check which IP address the web server is being started on, if a wrong IP address is being used, you can pass the --myip parameter to choose the correct network.
+
+To determine if the firewall is the issue, disable it for a few minutes and test.
 
 #### castnow fails on installation
 
@@ -20,7 +22,7 @@ https://github.com/nodejs/node-v0.x-archive/issues/3911
 
 digitalmediums commented on 27 Sep 2012
 
-I've found this is often a misnaming error, if you install from a package manager you bin may be called nodejs so you just need to symlink it like so "ln -s /usr/bin/nodejs /usr/local/bin/node"
+I've found this is often a misnaming error, if you install from a package manager you bin may be called **nodejs** so you just need to symlink it like so "ln -s /usr/bin/nodejs /usr/local/bin/node" or modify the /usr/local/bin/castnow to use **#!/usr/bin/env nodejs** .
 
 
 #### reporting bugs/issues
