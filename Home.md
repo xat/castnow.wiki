@@ -28,6 +28,6 @@ https://github.com/nodejs/node-v0.x-archive/issues/3911
 
 I've found this is often a misnaming error, if you install from a package manager you bin may be called **nodejs** so you just need to symlink it like so `ln -s /usr/bin/nodejs /usr/local/bin/node` or modify `/usr/local/bin/castnow` to use `#!/usr/bin/env nodejs`.
 
-#### reporting bugs/issues
+#### Reporting bugs/issues
 
 Please always append the debug output to your issues. You can enable the debug messages by setting the DEBUG ENV variable before running the `castnow` command like this: `DEBUG=castnow* castnow ./myvideo.mp4`
